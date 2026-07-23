@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Invoice Preview</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>SEERA COTTAGE</h1>
+
+<p>Old Polive Ln St,Rameswaram</p>
+
+<p>+91 9994939876</p>
+
+</div>
+
+<!-- PDF START -->
+
+<div class="form-card" id="invoicePreview">
+
+<h2 style="text-align:center;margin-bottom:25px;">
+
+Invoice Preview
+
+</h2>
+
+<div class="invoice-box">
+
+<div class="section">
+
+<h3>Customer Details</h3>
+
+<div class="rowItem">
+<span>Name</span>
+<span id="pCustomer"></span>
+</div>
+
+<div class="rowItem">
+<span>WhatsApp</span>
+<span id="pWhatsapp"></span>
+</div>
+
+</div>
+
+<div class="section">
+
+<h3>Stay Details</h3>
+
+<div class="rowItem">
+<span>Invoice No</span>
+<span id="pInvoiceNo"></span>
+</div>
+
+<div class="rowItem">
+<span>Date</span>
+<span id="pDate"></span>
+</div>
+
+<div class="rowItem">
+<span>Invoice Type</span>
+<span id="pType"></span>
+</div>
+
+<div class="rowItem">
+<span>Room No</span>
+<span id="pRoomNo"></span>
+</div>
+
+<div class="rowItem">
+<span>Room Type</span>
+<span id="pRoomType"></span>
+</div>
+
+<div class="rowItem">
+<span>Room Rent</span>
+<span id="pRent"></span>
+</div>
+
+<div class="rowItem">
+<span>Check In</span>
+<span id="pCheckIn"></span>
+</div>
+
+<div class="rowItem" id="checkoutRow">
+    <span>Check Out</span>
+    <span id="pCheckOut"></span>
+</div>
+
+</div>
+
+<div class="section">
+
+<h3>Payment Details</h3>
+
+<div class="rowItem">
+<span>Advance</span>
+<span id="pAdvance"></span>
+</div>
+
+<div class="rowItem">
+<span>Balance</span>
+<span id="pBalance"></span>
+</div>
+
+<div class="rowItem totalRow">
+<span>Total</span>
+<span id="pTotal"></span>
+</div>
+
+</div>
+
+<div class="stamp" id="previewStamp">
+
+PAID
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PDF END -->
+
+<div class="no-print">
+
+<button class="confirm-btn" id="editBtn">
+    Edit
+</button>
+
+<button
+class="confirm-btn"
+id="generateSend">
+
+📄 Generate PDF & Open WhatsApp
+
+</button>
+
+</div>
+
+<div class="footer">
+
+<h3>SEERA COTTAGE</h3>
+
+<p>📞 +91 9994939876</p>
+
+<p>Thank You. Visit Again.</p>
+
+</div>
+
+</div>
+
+<script src="js/preview.js"></script>
+
+<script src="js/pdf.js"></script>
+
+</body>
+
+</html>
